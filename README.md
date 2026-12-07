@@ -31,10 +31,7 @@ Outside of work, most of my open-source time goes into **Arabic AI**: tools, mod
 |---|---|---|
 | **[Rawi (راوي)](https://github.com/OmarSalah26/RAWI)** | Ollama-style runtime for Arabic TTS and STT. `pull`, `run` and `serve` models locally behind an OpenAI-compatible API. Available on [PyPI](https://pypi.org/project/rawi-speech/) with [full docs](https://omarsalah26.github.io/RAWI-docs/). | Python · FastAPI · ONNX · Docker |
 | **[Awesome Arabic AI](https://github.com/OmarSalah26/Awesome-Arabic-AI)** | Curated, community-maintained index of open-source Arabic LLMs, speech models, datasets and benchmarks. ⭐ 350+ | Markdown · Community |
-| **[Sakan (سكن)](https://github.com/OmarSalah26/Sakan)** | Full-stack student-housing marketplace for the Egyptian market, connecting students, owners and brokers. [Live site](https://www.sakan-egy.com/) | React · FastAPI · SQLAlchemy · Leaflet |
 | **[Build with AI · GDG Assiut 2025](https://github.com/OmarSalah26/Build-with-AI-GDG-Assiut-2025)** | Session materials, labs and community projects from the Google Developer Groups *Build with AI* event. | Gemini · Vertex AI · Python |
-| **[OCT Detector](https://github.com/OmarSalah26/OCT-Detector)** | Deep learning classifier for retinal OCT scans. | TensorFlow · CNNs |
-| **[COVID-19 Chest X-ray Diagnosis](https://github.com/OmarSalah26/Diagnoise-covid19-pneumonia-Chest-X-ray)** | Transfer-learning models to detect COVID-19 and pneumonia from chest X-rays, plus [CT-scan](https://github.com/OmarSalah26/covid-19-daignosis-form-CT-2d-scan) and [brain tumor](https://github.com/OmarSalah26/Brain-Tumor-detecion) work. | TensorFlow · Keras · OpenCV |
 
 ---
 
