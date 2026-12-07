@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-itsomarsalah26-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsomarsalah26/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-OmarSHemied-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/OmarSHemied)
-![Location](https://img.shields.io/badge/Based%20in-Canada-3a3a3c?style=flat)
 
 </div>
 
