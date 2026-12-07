@@ -66,12 +66,7 @@ Outside of work, most of my open-source time goes into **Arabic AI**: tools, mod
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
----
 
-## Community
-
-- 🎤 Maintainer of the **[Build with AI 2025 · GDG Assiut](https://github.com/OmarSalah26/Build-with-AI-GDG-Assiut-2025)** community repository
-- 🌍 Building open resources for the **Arabic AI** community
 
 ---
 
